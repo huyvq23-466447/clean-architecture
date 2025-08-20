@@ -1,0 +1,14 @@
+package com.example.cleanarchitecture.presentation.restful;
+
+import com.example.cleanarchitecture.application.service.company.CompanyService;
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@Slf4j
+@RequiredArgsConstructor
+public class CompanyController {
+
+  private final CompanyService companyService;
+}
