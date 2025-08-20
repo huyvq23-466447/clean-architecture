@@ -1,6 +1,6 @@
-package com.example.cleanarchitecture.application.service.helper.impl;
+package com.example.cleanarchitecture.application.helper.impl;
 
-import com.example.cleanarchitecture.application.service.helper.ExampleServiceHelper;
+import com.example.cleanarchitecture.application.helper.ExampleServiceHelper;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
