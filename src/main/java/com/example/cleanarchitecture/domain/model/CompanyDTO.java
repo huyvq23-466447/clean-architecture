@@ -5,7 +5,7 @@ import lombok.Data;
 
 @Data
 @Builder
-public class Company {
+public class CompanyDTO {
 
   private Long id;
 }
